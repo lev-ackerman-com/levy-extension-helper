@@ -4,12 +4,12 @@ A Chromium browser extension that improves playback compatibility on the Levy we
 
 ## Features
 
-- **Playback request compatibility** — applies supported request headers (such as `Referer` and `Origin`) to video-server requests registered by the Levy player.
+- **All-sites mode** — extends ad and popup blocking to other websites. This setting is experimental and is disabled by default.
 - **Ad-domain blocking** — blocks domains from the bundled filter lists while browsing the Levy website.
 - **Popup protection** — blocks popup attempts from supported video frames and can close popup tabs opened by those frames.
 - **Protection controls** — enable or disable protection features from the extension popup.
 - **Activity counters** — view available popup and blocked-request counts.
-- **Optional all-sites mode** — extends ad and popup blocking to other websites. This setting is experimental and is disabled by default.
+
 
 ## Requirements
 
