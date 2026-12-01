@@ -1,14 +1,14 @@
 <h1 align="center">Levy Helper</h1>
 
 <p align="center">
-  A browser extension for enhanced playback compatibility and browsing protection.
+  A browser extension for enhanced compatibility and browsing protection.
 </p>
 
 <p align="center">
   <img src="adblock-helper/icons/icon128.png" width="128" alt="Levy Helper">
 </p>
 
-A Chromium browser extension that improves playback compatibility on the Levy website and provides optional ad and popup protection.
+A Chromium-based browser extension designed to enhance the browsing and playback experience on the website. Levy Helper provides improved playback compatibility through optimized network request handling, while offering optional ad-domain filtering and popup protection to help minimize unwanted interruptions during browsing. It also includes customizable protection settings, website-specific controls, and activity counters, allowing users to manage how the extension operates according to their preferences. With a lightweight design and straightforward configuration, Levy Helper aims to provide a smoother, more convenient, and more controlled viewing experience.
 
 ## Features
 
