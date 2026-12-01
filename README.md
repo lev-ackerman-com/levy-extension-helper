@@ -52,13 +52,7 @@ Add your screenshots to `assets/images/` using the filenames below. The images a
 | Select Load unpacked | `assets/images/4.png` |
 | Choose the folder containing `manifest.json` | `assets/images/5.png` |
 
-![Open extension management](assets/images/2.png)
 
-![Enable Developer mode](assets/images/3.png)
-
-![Select Load unpacked](assets/images/4.png)
-
-![Choose the extension folder](assets/images/5.png)
 
 ## Using the Extension
 
