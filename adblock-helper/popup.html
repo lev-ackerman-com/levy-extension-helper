@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Levy Helper</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="icons/icon48.png" class="logo" alt="">
+    <div><h1>Levy Helper</h1><span id="ver" class="muted">v1.6.0</span></div>
+  </div>
+  <label class="switch" title="Turn all blocking on or off"><input type="checkbox" id="master"><span class="slider"></span></label>
+</header>
+
+<div id="banner" class="banner on">PROTECTION ACTIVE</div>
+
+<nav class="tabs">
+  <button data-view="home" class="active">Overview</button>
+  <button data-view="settings">Settings</button>
+</nav>
+
+<main id="home">
+  <div class="label">Popups blocked</div>
+  <section class="stats">
+    <div><b id="p-session">0</b><span>This session</span></div>
+    <div><b id="p-tab">0</b><span>This tab</span></div>
+    <div><b id="p-all">0</b><span>All time</span></div>
+  </section>
+
+  <div class="label">Ad requests blocked</div>
+  <section class="stats small">
+    <div><b id="a-session">0</b><span>This session</span></div>
+    <div><b id="a-tab">0</b><span>This tab</span></div>
+    <div><b id="a-all">0</b><span>All time</span></div>
+  </section>
+
+  <section class="site">
+    <span id="dot" class="dot"></span>
+    <div><strong id="host">-</strong><span id="hoststate" class="muted"></span></div>
+    <button id="allowbtn" class="mini" hidden>Allow site</button>
+  </section>
+
+  <div class="label row"><span>Top blocked domains</span><span id="uniq" class="muted"></span></div>
+  <ul id="list" class="list"></ul>
+</main>
+
+<main id="settings" hidden>
+  <div class="label">Scope</div>
+  <label class="opt warnbox"><div><strong>Block on all sites <span class="chip a">Experimental</span></strong>
+    <span class="warntext">OFF by default. Warning: this applies popup and ad blocking to every website you open. It can break logins, payments and some pages. If a site breaks, open this popup on it and press "Allow site". Reload your tabs after changing.</span></div>
+    <span class="switch"><input type="checkbox" id="s-allsites"><span class="slider"></span></span></label>
+  <ul id="allowlist" class="list" hidden></ul>
+
+  <div class="label">Protection</div>
+  <label class="opt"><div><strong>Block Ad domains</strong><span id="adhint">Blocks known Ad servers</span></div>
+    <span class="switch"><input type="checkbox" id="s-adblock"><span class="slider"></span></span></label>
+  <label class="opt"><div><strong>Block Ad popups</strong><span>Stops window.open and new-tab links in the player before a tab opens. Reload after changing.</span></div>
+    <span class="switch"><input type="checkbox" id="s-jsblock"><span class="slider"></span></span></label>
+  <label class="opt"><div><strong>Close popup Ad tabs</strong><span>Backup: closes a tab the player still managed to open</span></div>
+    <span class="switch"><input type="checkbox" id="s-popblock"><span class="slider"></span></span></label>
+
+  <div class="label">Data</div>
+  <button id="reset" class="btn">Reset counters</button>
+  <p class="note muted">Ad counts only work while the extension is loaded unpacked (Chrome only reports blocked requests that way). Nothing leaves your browser.</p>
+</main>
+<script src="popup.js"></script>
+</body>
+</html>
