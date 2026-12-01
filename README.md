@@ -1,6 +1,12 @@
-# Levy Helper 
+<h1 align="center">Levy Helper</h1>
 
-![Levy Helper](adblock-helper/icons/icon128.png)
+<p align="center">
+  A browser extension for enhanced playback compatibility and browsing protection.
+</p>
+
+<p align="center">
+  <img src="adblock-helper/icons/icon128.png" width="128" alt="Levy Helper">
+</p>
 
 A Chromium browser extension that improves playback compatibility on the Levy website and provides optional ad and popup protection.
 
